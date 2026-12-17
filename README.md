@@ -6,7 +6,7 @@ I'm an independent developer in Kentucky. I build iPhone and Mac apps, LoRa mesh
 
 #### Apps
 
-- **[WattBench](https://redthoroughbred.github.io/wattbench/)**: your FNIRSI FNB58 USB meter, live on iPhone, iPad and Mac. Readings, recordings, guided tests and reports. $2.99, no subscription.
+- **[WattBench](https://redthoroughbred.github.io/wattbench/)**: your FNIRSI FNB58 USB meter, live on iPhone, iPad and Mac. Readings, recordings, guided tests and reports. $1.99, no subscription.
   DO NOT PURCHASE THE APP IF YOU DO NOT ALREADY HAVE THE FNB58 DEVICE.
 - **[Repot: Plant Care](https://therepotapp.com)**: the whole workbench for a home nursery, worm bins included. Free to start; pay once.
 - **[RedSynth Pad](https://redthoroughbred.github.io/redsynth/)**: a photo becomes an instrument. Play it with your fingers or a MIDI keyboard, on iPhone, iPad and Mac. $9.99 once.
